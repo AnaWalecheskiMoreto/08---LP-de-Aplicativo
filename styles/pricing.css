@@ -7,6 +7,12 @@
 
     & .cards {
         margin-top: 2rem;
+
+        & li {
+            color: var(--text-color-secondary);
+            background: url(../assets/icons/Check.svg) no-repeat;
+            padding-left: 2rem;
+        }
     }
 
     & h3 {
@@ -39,11 +45,7 @@
         background: radial-gradient(var(--text-color-secondary), var(--surface-color) 70%);
     }
 
-    & li {
-        color: var(--text-color-secondary);
-        background: url(../assets/icons/Check.svg) no-repeat;
-        padding-left: 2rem;
-    }
+    
 
     & ul + small {
         display: block;
